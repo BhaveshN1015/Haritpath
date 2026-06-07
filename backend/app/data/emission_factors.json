@@ -1,0 +1,59 @@
+{
+  "version": "2024-25",
+  "sources": {
+    "electricity": "CEA Annual Report 2023-24",
+    "transport": "MoEFCC / IPCC AR5",
+    "food": "IPCC AR6 / FAO 2023",
+    "shopping": "Carbon Trust adapted for India"
+  },
+  "electricity": {
+    "grid_factor_kg_per_kwh": 0.716
+  },
+  "transport": {
+    "car_petrol": 0.192,
+    "car_diesel": 0.171,
+    "car_cng": 0.113,
+    "bike_petrol": 0.089,
+    "auto_cng": 0.067,
+    "metro": 0.031,
+    "bus": 0.045,
+    "cab_petrol": 0.192,
+    "cab_cng": 0.113,
+    "train": 0.012,
+    "flight_domestic": 0.255,
+    "walking": 0.0,
+    "cycling": 0.0
+  },
+  "food_per_meal": {
+    "veg": 0.35,
+    "eggetarian": 0.55,
+    "nonveg_chicken": 1.1,
+    "nonveg_mutton": 2.8,
+    "nonveg_fish": 0.9,
+    "nonveg_beef": 5.4
+  },
+  "shopping": {
+    "clothing_fast_fashion": 4.2,
+    "clothing_quality": 2.1,
+    "electronics_phone": 70.0,
+    "electronics_laptop": 300.0,
+    "electronics_small": 12.0,
+    "general_per_1000_inr": 1.8
+  },
+  "energy": {
+    "lpg_cylinder_14kg": 12.8,
+    "png_per_scm": 2.04
+  },
+  "diet_monthly_baseline_kg": {
+    "veg": 18.0,
+    "eggetarian": 24.0,
+    "nonveg_occasional": 35.0,
+    "nonveg_daily": 52.0
+  },
+  "electricity_monthly_kwh": {
+    "low": 80,
+    "medium": 200,
+    "high": 450,
+    "very_high": 800
+  }
+}

@@ -1,0 +1,20 @@
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 12px; }
+.title { font-size: 20px; font-weight: 600; }
+.empty { text-align: center; padding: 3rem; color: var(--color-text-tertiary); background: var(--color-surface); border-radius: var(--radius-lg); border: 1px solid var(--color-border-light); }
+.layout {}
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.tab { font-size: 13px; font-weight: 500; padding: 6px 14px; border-radius: 20px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text-secondary); cursor: pointer; transition: all 0.15s; }
+.tab:hover { background: var(--color-blue-50); border-color: var(--color-blue-100); }
+.tabActive { background: var(--color-blue-500); color: #fff; border-color: var(--color-blue-500); }
+.content {}
+.statCard { background: var(--color-surface); border-radius: var(--radius-lg); padding: 1rem; border: 1.5px solid; text-align: center; }
+.statLabel { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-tertiary); margin-bottom: 6px; }
+.statVal { display: block; font-size: 20px; font-weight: 600; color: var(--color-text-primary); }
+.mainGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 0; }
+@media (max-width: 700px) { .mainGrid { grid-template-columns: 1fr; } }
+.insightCard { background: var(--color-green-50); border: 1px solid var(--color-green-100); border-radius: var(--radius-lg); padding: 1.25rem; }
+.insightTitle { font-size: 13px; font-weight: 500; color: var(--color-green-700); margin-bottom: 8px; }
+.insightText { font-size: 13px; color: var(--color-green-900); line-height: 1.65; }
+.spendRow { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--color-border-light); font-size: 13px; color: var(--color-text-secondary); }
+.spendRow:last-child { border-bottom: none; }
+.treeLine { text-align: center; font-size: 13px; color: var(--color-green-700); background: var(--color-green-50); border-radius: var(--radius-md); padding: 10px; margin-top: 1rem; font-weight: 500; }

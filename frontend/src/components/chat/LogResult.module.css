@@ -1,0 +1,54 @@
+.container {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-top: 1rem;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: var(--color-surface-2);
+  border-bottom: 1px solid var(--color-border-light);
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.date { font-size: 15px; font-weight: 500; }
+.sub { font-size: 12px; color: var(--color-text-tertiary); margin-top: 2px; }
+.totals { display: flex; align-items: center; gap: 12px; }
+.totalItem { text-align: center; }
+.totalLabel { display: block; font-size: 11px; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.totalValueBlue { display: block; font-size: 22px; font-weight: 600; color: var(--color-blue-700); }
+.totalValueGreen { display: block; font-size: 22px; font-weight: 600; color: var(--color-green-700); }
+.totalDivider { width: 1px; height: 36px; background: var(--color-border); }
+
+.entries { padding: 1rem 1.25rem; }
+.entry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--color-border-light);
+}
+.entry:last-child { border-bottom: none; }
+.entryIcon { font-size: 16px; flex-shrink: 0; }
+.entryLabel { flex: 1; font-size: 13px; color: var(--color-text-secondary); }
+.entryMetrics { display: flex; gap: 12px; flex-shrink: 0; }
+.entrySpend { font-size: 13px; font-weight: 500; color: var(--color-blue-700); }
+.entryCo2 { font-size: 13px; font-weight: 500; color: var(--color-green-700); min-width: 80px; text-align: right; }
+
+.tip {
+  display: flex;
+  gap: 12px;
+  padding: 1rem 1.25rem;
+  background: var(--color-green-50);
+  border-top: 1px solid #C5E3A0;
+}
+.tipIcon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+.tipTitle { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-green-700); margin-bottom: 4px; }
+.tipText { font-size: 13px; color: var(--color-green-900); line-height: 1.55; }
+.tipSaving { font-size: 13px; color: var(--color-green-700); margin-top: 6px; }
+.tipSaving strong { color: var(--color-green-900); }

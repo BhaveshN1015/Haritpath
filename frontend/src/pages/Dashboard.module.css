@@ -1,0 +1,50 @@
+.loading { display: flex; align-items: center; justify-content: center; height: 60vh; }
+.spinner { width: 36px; height: 36px; border: 3px solid var(--color-border); border-top-color: var(--color-blue-500); border-radius: 50%; animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 12px; }
+.greeting { font-size: 20px; font-weight: 600; color: var(--color-text-primary); }
+.headerSub { font-size: 13px; color: var(--color-text-tertiary); margin-top: 2px; }
+
+.metricCard { border-radius: var(--radius-lg); padding: 1rem 1.25rem; border: 1px solid; }
+.metricLabel { display: block; font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; }
+.metricValue { display: block; font-size: 22px; font-weight: 600; }
+.metricSub { display: block; font-size: 11px; margin-top: 3px; opacity: 0.75; }
+
+.metric_blue { background: var(--color-blue-50); border-color: var(--color-blue-100); }
+.metric_blue .metricLabel { color: var(--color-blue-700); }
+.metric_blue .metricValue { color: var(--color-blue-900); }
+.metric_green { background: var(--color-green-50); border-color: var(--color-green-100); }
+.metric_green .metricLabel { color: var(--color-green-700); }
+.metric_green .metricValue { color: var(--color-green-900); }
+.metric_teal { background: var(--color-teal-50); border-color: #9FE1CB; }
+.metric_teal .metricLabel { color: var(--color-teal-700); }
+.metric_teal .metricValue { color: var(--color-teal-700); }
+.metric_amber { background: var(--color-amber-50); border-color: #F6D08A; }
+.metric_amber .metricLabel { color: var(--color-amber-700); }
+.metric_amber .metricValue { color: var(--color-amber-700); }
+
+.mainGrid { display: grid; grid-template-columns: 1fr 340px; gap: 1rem; }
+@media (max-width: 800px) { .mainGrid { grid-template-columns: 1fr; } }
+
+.tipCard { background: var(--color-green-50); border: 1px solid var(--color-green-100); border-radius: var(--radius-lg); padding: 1rem 1.25rem; display: flex; gap: 12px; }
+.tipIcon { font-size: 22px; flex-shrink: 0; }
+.tipTitle { font-size: 11px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; color: var(--color-green-700); margin-bottom: 5px; }
+.tipText { font-size: 13px; color: var(--color-green-900); line-height: 1.55; }
+
+.streak { font-size: 13px; font-weight: 500; color: var(--color-amber-700); background: var(--color-amber-50); padding: 3px 10px; border-radius: 20px; }
+.monthStats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.monthStat { text-align: center; padding: 12px; background: var(--color-surface-2); border-radius: var(--radius-md); }
+.monthStatLabel { display: block; font-size: 11px; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+.monthStatVal { font-size: 20px; font-weight: 600; }
+
+.budgetRow { margin-bottom: 10px; }
+.budgetCat { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 5px; }
+.budgetAmt { color: var(--color-text-tertiary); font-size: 12px; }
+.budgetTrack { background: var(--color-border-light); border-radius: 4px; height: 7px; overflow: hidden; }
+.budgetFill { height: 100%; background: var(--color-blue-500); border-radius: 4px; transition: width 0.4s; }
+.budgetWarn .budgetFill { background: var(--color-amber-500); }
+.budgetOver .budgetFill { background: var(--color-red-500); }
+
+.setBudgetLink { font-size: 12px; color: var(--color-blue-500); font-weight: 500; }
+.noBudget { background: var(--color-surface-2); border-radius: var(--radius-md); padding: 1rem; text-align: center; font-size: 13px; color: var(--color-text-tertiary); }
